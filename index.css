@@ -1,0 +1,15 @@
+/* Thai Tone Mark Adjustments */
+.thai-tone-mark {
+  position: relative;
+  top: -0.15em; /* Lift the tone mark slightly */
+}
+
+.thai-tone-mark-left {
+  position: relative;
+  left: -0.1em; /* Shift slightly left to avoid overlapping tall consonants */
+}
+
+/* Ensure font-thai uses Sarabun */
+.font-thai {
+  font-family: 'Sarabun', sans-serif;
+}
